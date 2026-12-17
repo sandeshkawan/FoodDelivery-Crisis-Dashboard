@@ -1,0 +1,13 @@
+# Challenge datasets are not redistributed; keep local copies out of git
+data/
+*.csv
+
+# Power BI local cache / backups
+*.pbix.bak
+.pbi/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
