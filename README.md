@@ -84,9 +84,9 @@ FoodDelivery-Crisis-Dashboard/
 1. Install [Power BI Desktop](https://www.microsoft.com/power-platform/products/power-bi/desktop) (Windows, free).
 2. Get the challenge datasets (`fact_orders.csv`, `dim_customer.csv`, ...) from the Codebasics Resume Project
    Challenge #18 page.
-3. Open `dashboard/QuickBite_Crisis_Recovery_Dashboard.pbit`. The template's queries point at the author's local
-   folder, so when Power BI reports a missing file go to **Transform data → Data source settings → Change Source**
-   and point each table at your copy of the CSV files, then **Refresh**.
+3. Open `dashboard/QuickBite_Crisis_Recovery_Dashboard.pbit`. Power BI asks for one parameter, **DataFolder**:
+   enter the folder that holds the CSV files, ending with a backslash (for example `C:\RPC_18_Datasets\`), then
+   click **Load**. To change it later: **Transform data → Edit parameters**.
 
 To just look at the result, open `dashboard/Recovery_Dashboard.pdf`.
 
