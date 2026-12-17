@@ -5,8 +5,9 @@ it was hit by a food-safety scandal and a week-long delivery outage. The dashboa
 **crisis** and **recovery** phases to show where customers, orders, ratings and restaurant sales were lost, and
 which customers came back.
 
-Built for the Codebasics Resume Project Challenge #18
-("Provide Insights for a Crisis Recovery to an Online Food Delivery Startup").
+Built for the [Codebasics](https://codebasics.io) Resume Project Challenge #18
+("Provide Insights for a Crisis Recovery to an Online Food Delivery Startup"). The problem statement and datasets
+belong to Codebasics and are available from their challenge page, so they are not included here.
 
 ![Dashboard preview](images/dashboard_preview.png)
 
@@ -73,8 +74,6 @@ FoodDelivery-Crisis-Dashboard/
 ├── dashboard/
 │   ├── QuickBite_Crisis_Recovery_Dashboard.pbit   Power BI template (report + model, no data)
 │   └── Recovery_Dashboard.pdf                     static export of the dashboard
-├── docs/
-│   └── RPC_18_Problem_Statement.pdf               challenge brief
 ├── images/
 │   └── dashboard_preview.png                      preview used in this README
 └── README.md
